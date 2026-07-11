@@ -14,6 +14,7 @@
 
 - Python
 - File Handling
+- Bash Commands and Linux Familiarity
 - Log Analysis
 - Cybersecurity Fundamentals
 - Data Processing
