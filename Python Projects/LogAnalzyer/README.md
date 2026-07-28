@@ -8,7 +8,7 @@
 4. Categorizes successful and failed logins
 5. Generates a report
 
-## N.B: Please note that this would only work on fedora linux, as the subprocess is coded in that format, if you would like to change it, change it according the operating system.
+## N.B: Please note that this would only work on Fedora Linux, as the subprocess is coded in that format, if you would like to change it, change it according the operating system.
 
 ## Skills Demonstrated
 
